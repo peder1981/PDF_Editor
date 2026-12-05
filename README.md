@@ -103,4 +103,4 @@ cd tests && python test_pdf_editor.py
 
 ## Licença
 
-MIT
+GNU Affero General Public License v3.0 (AGPLv3) — veja o arquivo [LICENSE](LICENSE).
